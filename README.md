@@ -2,78 +2,44 @@
   <img src="./assets/architecture-banner.svg" width="100%" alt="Jeskson — Full-stack Architect" />
 </div>
 
-<div align="center">
-  <h3>把复杂系统做稳，把技术能力变成业务增长。</h3>
-  <p>
-    <a href="https://juejin.cn/user/1451011081249175">技术文章</a> ·
-    <a href="https://www.1024bat.cn">个人博客</a> ·
-    <a href="https://github.com/webVueBlog?tab=repositories">开源项目</a> ·
-    <a href="https://webvueblog.github.io/JavaPlusDoc/">JavaPlusDoc</a>
-  </p>
-</div>
+# 你好，我是哪吒（Jeskson）
 
-## 👋 关于我
+我是一名全栈架构师，做过物联网、SaaS 和电商系统。从第一台设备接入，到百万级用户与设备的服务架构，再到支撑亿级营收的业务系统，我的工作贯穿架构设计、开发交付和上线后的持续优化。
 
-我是 **哪吒（Jeskson）**，一名全栈架构师，长期专注于 **IoT、SaaS、微服务、高并发系统与 AI 应用工程化**。
+这里分享两类实践：**怎样让设备和服务可靠地传递消息**，以及**怎样让 AI 帮忙解决工程问题，并验证它的答案**。
 
-我擅长从业务目标出发，完成产品从 **0 到 1 的架构设计、研发交付与持续演进**，并将技术能力转化为可衡量的业务成果。
+[大模型实战指南](https://webvueblog.github.io/llm-practice/) · [JavaPlus 技术文档](https://webvueblog.github.io/JavaPlusDoc/) · [掘金文章](https://juejin.cn/user/1451011081249175) · [全部仓库](https://github.com/webVueBlog?tab=repositories)
 
-| 🏗️ 从 0 到 1 | ⚡ 大规模系统 | 💰 商业化实践 |
-| :---: | :---: | :---: |
-| IoT、SaaS、电商与 AI 平台 | 百万级用户与设备、高并发数据处理 | 亿级营收系统建设与长期演进 |
+## 从一个问题开始
 
-> Full-stack architect specializing in **IoT, microservices, distributed systems, and AI-powered applications**. I build production systems that scale from idea to impact.
+- **不知道技术名，怎么让 AI 帮忙找方案？** 从[门店合表练习](https://webvueblog.github.io/llm-practice/start.html)开始，学着说清目标、比较方案，再用小样例验证。
+- **上亿条数据怎么写得更快？** 用[商品目录同步案例](https://webvueblog.github.io/llm-practice/batch.html)算一算，两小时内同步 1.2 亿条记录和只同步 120 万条变更，每秒分别要写多少条。
+- **想系统学习 Java 后端？** 在 [JavaPlusDoc](https://webvueblog.github.io/JavaPlusDoc/) 按主题查阅 Java 基础、微服务和分布式架构。
 
-## 🧭 当前关注
+## 精选项目
 
-```text
-Device / Web / App
-        ↓
-  API & IoT Gateway
-        ↓
-Microservices · Event Streaming · AI Agents
-        ↓
-Data · Observability · Cloud Native
-```
-
-## 🧰 技术雷达
-
-| 领域 | 技术 |
+| 工程问题 | 从哪里看起 |
 | --- | --- |
-| 后端与架构 | `Java` `Go` `Spring Boot` `Spring Cloud` `Netty` `MySQL` `Redis` `Kafka` `RabbitMQ` `Elasticsearch` |
-| 前端与客户端 | `Vue 3` `TypeScript` `Vite` `Node.js` `UniApp` `Flutter` |
-| 云原生与效能 | `Docker` `Kubernetes` `Jenkins` `GitHub Actions` `Prometheus` `Grafana` `Nginx` |
-| 探索方向 | `IoT` `分布式系统` `可观测性` `AI Agent` `RAG` `AI 应用工程化` |
+| UDP 设备怎样收发消息？ | [Springboot-IOT-Gateway](https://github.com/webVueBlog/Springboot-IOT-Gateway) 将上行报文转发到 Kafka 或 MQTT，也能把下行指令发给指定设备。 |
+| 平台如何识别设备报文？ | [Springboot-IOT-Platform](https://github.com/webVueBlog/Springboot-IOT-Platform) 展示协议管理、Modbus 解码和消息转发。 |
+| MQTT 服务端怎样实现？ | [da-mqtt](https://github.com/webVueBlog/da-mqtt) 和 [mqtt-client-java](https://github.com/webVueBlog/mqtt-client-java) 可以对照阅读，分别看服务端和客户端。 |
+| 分布式推送用到了哪些组件？ | [springboot-cloud-push](https://github.com/webVueBlog/springboot-cloud-push) 展示 Netty、Nacos、Redis 和 RocketMQ 在推送服务中的应用。 |
+| 前端、后端和移动端怎样配合？ | [Mall-system-Java-Vue-Uni-app](https://github.com/webVueBlog/Mall-system-Java-Vue-Uni-app) 以商城为例，串联 Java 后端、Vue 前端和 UniApp 客户端。 |
 
-## 🚀 精选项目
+## 按方向浏览项目
 
-| 项目 | 方向 | 简介 |
-| --- | --- | --- |
-| [da-mqtt](https://github.com/webVueBlog/da-mqtt) | IoT | MQTT Broker 与物联网消息通信实践 |
-| [Springboot-IOT-Platform](https://github.com/webVueBlog/Springboot-IOT-Platform) | IoT | Spring Boot IoT 平台 |
-| [Springboot-IOT-Gateway](https://github.com/webVueBlog/Springboot-IOT-Gateway) | Gateway | IoT 设备接入与网关服务 |
-| [bi-backend](https://github.com/webVueBlog/bi-backend) | AI / BI | 智能 BI 平台后端 |
-| [springboot-cloud-push](https://github.com/webVueBlog/springboot-cloud-push) | Distributed | 分布式消息推送服务 |
-| [Mall-system-Java-Vue-Uni-app](https://github.com/webVueBlog/Mall-system-Java-Vue-Uni-app) | Full Stack | Java、Vue 与 UniApp 商城系统 |
-
-## 🗂️ 项目全景
-
-<details open>
+<details>
 <summary><strong>🤖 AI、数据与自动化</strong></summary>
-
-<br />
 
 - [github-skills-daily](https://github.com/webVueBlog/github-skills-daily) — 每日追踪热门 AI Agent Skills 与行业应用
 - [go](https://github.com/webVueBlog/go) — Go LLM 工具与 AI 聊天助手
-- [bi-backend](https://github.com/webVueBlog/bi-backend) — 智能 BI 平台后端
+- [llm-practice](https://github.com/webVueBlog/llm-practice) — 大模型实战指南源码、提问模板与离线练习
 - [bing-wallpaper](https://github.com/webVueBlog/bing-wallpaper) — Deno 与 GitHub Actions 自动化壁纸任务
 
 </details>
 
 <details>
 <summary><strong>📡 IoT、Netty 与实时通信</strong></summary>
-
-<br />
 
 - **IoT 平台与网关：** [Springboot-IOT-Platform](https://github.com/webVueBlog/Springboot-IOT-Platform) · [Springboot-IOT-Gateway](https://github.com/webVueBlog/Springboot-IOT-Gateway) · [IOTData](https://github.com/webVueBlog/IOTData) · [gd-official-protocol](https://github.com/webVueBlog/gd-official-protocol)
 - **MQTT：** [da-mqtt](https://github.com/webVueBlog/da-mqtt) · [mqtt-client-java](https://github.com/webVueBlog/mqtt-client-java)
@@ -85,8 +51,6 @@ Data · Observability · Cloud Native
 
 <details>
 <summary><strong>☕ Java、微服务与分布式架构</strong></summary>
-
-<br />
 
 - **微服务架构：** [springcloud-alibaba-ddd](https://github.com/webVueBlog/springcloud-alibaba-ddd) · [microservice](https://github.com/webVueBlog/microservice) · [java-cloud](https://github.com/webVueBlog/java-cloud)
 - **消息与延迟任务：** [delayqueue-redission-kafka](https://github.com/webVueBlog/delayqueue-redission-kafka) · [redis-delay-queue](https://github.com/webVueBlog/redis-delay-queue) · [kafka-send-message](https://github.com/webVueBlog/kafka-send-message)
@@ -100,8 +64,6 @@ Data · Observability · Cloud Native
 <details>
 <summary><strong>🏢 业务系统与行业解决方案</strong></summary>
 
-<br />
-
 - [Charging-pile-cloud-platform](https://github.com/webVueBlog/Charging-pile-cloud-platform) — 充电桩云平台
 - [Mall-system-Java-Vue-Uni-app](https://github.com/webVueBlog/Mall-system-Java-Vue-Uni-app) — Java、Vue 与 UniApp 商城系统
 - [benben](https://github.com/webVueBlog/benben) — 社区系统
@@ -113,8 +75,6 @@ Data · Observability · Cloud Native
 
 <details>
 <summary><strong>🎨 前端工程、可视化与 3D</strong></summary>
-
-<br />
 
 - **工程模板：** [vue3-vite-pinia-template](https://github.com/webVueBlog/vue3-vite-pinia-template) · [Vite-Vue3-TypeScript](https://github.com/webVueBlog/Vite-Vue3-TypeScript) · [vue3-vite2-ts4](https://github.com/webVueBlog/vue3-vite2-ts4) · [website](https://github.com/webVueBlog/website) · [webpack-studying](https://github.com/webVueBlog/webpack-studying)
 - **组件与底层：** [gd-ui-comonents](https://github.com/webVueBlog/gd-ui-comonents) · [uui](https://github.com/webVueBlog/uui) · [mini-vue](https://github.com/webVueBlog/mini-vue) · [write-vue-js](https://github.com/webVueBlog/write-vue-js) · [promise](https://github.com/webVueBlog/promise) · [jsda](https://github.com/webVueBlog/jsda)
@@ -128,8 +88,6 @@ Data · Observability · Cloud Native
 <details>
 <summary><strong>📱 跨端、Flutter 与桌面应用</strong></summary>
 
-<br />
-
 - **跨端框架：** [unida](https://github.com/webVueBlog/unida) · [uniapp-h5](https://github.com/webVueBlog/uniapp-h5) · [taro-master](https://github.com/webVueBlog/taro-master) · [taro_gift_send](https://github.com/webVueBlog/taro_gift_send)
 - **Flutter：** [Flutter](https://github.com/webVueBlog/Flutter) · [egg-flutter-templates](https://github.com/webVueBlog/egg-flutter-templates) · [flutter_login_ui](https://github.com/webVueBlog/flutter_login_ui) · [tomato_clock](https://github.com/webVueBlog/tomato_clock) · [socket_im_flutter](https://github.com/webVueBlog/socket_im_flutter)
 - **桌面端：** [electron-vue](https://github.com/webVueBlog/electron-vue)
@@ -138,8 +96,6 @@ Data · Observability · Cloud Native
 
 <details>
 <summary><strong>📚 算法、面试与知识库</strong></summary>
-
-<br />
 
 - **算法专题：** [LeetCode-HOT-100](https://github.com/webVueBlog/LeetCode-HOT-100) · [Bytedance-campus-59-Leetcode](https://github.com/webVueBlog/Bytedance-campus-59-Leetcode) · [Tencent-50-Leetcode](https://github.com/webVueBlog/Tencent-50-Leetcode) · [Quick-Hand-Algorithm](https://github.com/webVueBlog/Quick-Hand-Algorithm)
 - **算法合集：** [Leetcode](https://github.com/webVueBlog/Leetcode) · [leetcode-javascript](https://github.com/webVueBlog/leetcode-javascript) · [nice-js-leetcode](https://github.com/webVueBlog/nice-js-leetcode)
@@ -151,8 +107,6 @@ Data · Observability · Cloud Native
 <details>
 <summary><strong>🛠️ DevOps、工具与收藏</strong></summary>
 
-<br />
-
 - **DevOps：** [docker-config](https://github.com/webVueBlog/docker-config)
 - **GitHub 自动化：** [awesome-stars-webVueBlog](https://github.com/webVueBlog/awesome-stars-webVueBlog) · [nice-my-friend](https://github.com/webVueBlog/nice-my-friend)
 - **收藏整理：** [awesome-collection](https://github.com/webVueBlog/awesome-collection)
@@ -160,16 +114,15 @@ Data · Observability · Cloud Native
 
 </details>
 
-## 📡 找到我
+## 常用技术
 
-- [掘金：我是哪吒](https://juejin.cn/user/1451011081249175)
-- [技术博客：1024bat.cn](https://www.1024bat.cn)
-- [技术博客：1024bibi.com](https://www.1024bibi.com)
-- [GitHub 仓库与贡献](https://github.com/webVueBlog?tab=repositories)
+| 领域 | 技术 |
+| --- | --- |
+| 后端与架构 | `Java` `Go` `Spring Boot` `Spring Cloud` `Netty` `MySQL` `Redis` `Kafka` `RabbitMQ` `Elasticsearch` |
+| 前端与客户端 | `Vue 3` `TypeScript` `Vite` `Node.js` `UniApp` `Flutter` |
+| 云原生与效能 | `Docker` `Kubernetes` `Jenkins` `GitHub Actions` `Prometheus` `Grafana` `Nginx` |
+| 正在探索 | `IoT` `分布式系统` `可观测性` `AI Agent` `RAG` `AI 应用工程化` |
 
 ---
 
-<div align="center">
-  <strong>Build for scale. Design for change. Ship for impact.</strong><br />
-  如果你对 IoT、分布式架构、AI 应用或开源协作感兴趣，欢迎发起讨论。
-</div>
+欢迎在对应仓库的 Issues 里交流。遇到问题时，附上最小复现步骤、预期结果和实际结果，方便一起排查。
