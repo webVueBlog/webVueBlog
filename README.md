@@ -6,7 +6,7 @@
 
 全栈架构师，专注物联网、分布式系统和 AI 应用。我做过 SaaS 和电商平台，负责从架构设计到上线后的持续优化，积累了服务百万级用户与设备、支撑亿级营收的系统建设经验。
 
-[大模型实战指南](https://webvueblog.github.io/llm-practice/) · [JavaPlus 技术文档](https://webvueblog.github.io/JavaPlusDoc/) · [掘金文章](https://juejin.cn/user/1451011081249175) · [全部仓库](https://github.com/webVueBlog?tab=repositories)
+**[3D 交互式作品集 · 代码小屋](https://webvueblog.github.io/dev-room-portfolio/)** · [大模型实战指南](https://webvueblog.github.io/llm-practice/) · [JavaPlus 技术文档](https://webvueblog.github.io/JavaPlusDoc/) · [掘金文章](https://juejin.cn/user/1451011081249175) · [全部仓库](https://github.com/webVueBlog?tab=repositories)
 
 ## 跟着一条消息读源码
 
