@@ -8,6 +8,8 @@
 
 **[3D 交互式作品集 · 代码小屋](https://webvueblog.github.io/dev-room-portfolio/)** · [大模型实战指南](https://webvueblog.github.io/llm-practice/) · [JavaPlus 技术文档](https://webvueblog.github.io/JavaPlusDoc/) · [掘金文章](https://juejin.cn/user/1451011081249175) · [全部仓库](https://github.com/webVueBlog?tab=repositories)
 
+[![代码小屋动态预览，点击进入 Jeskson 的 3D 交互式作品集](./assets/dev-room.gif)](https://webvueblog.github.io/dev-room-portfolio/)
+
 ## 跟着一条消息读源码
 
 设备发出一条消息，网关怎么接收，服务端怎么应答，应用又怎么推送？下面三个独立项目分别展示其中一个环节。
